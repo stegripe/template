@@ -26,10 +26,10 @@
         "npm": ">=7.0.0"
     },
     "devDependencies": {
-        "@biomejs/biome": "^2.6.11",
+        "@biomejs/biome": "^2.6.12",
         "@stegripe/biomejs-config": "^1.1.0",
         "@types/node": "^24.19.5",
-        "rimraf": "^6.1.5",
+        "rimraf": "^6.1.6",
         "typescript": "^7.1.2"
     }
 }
