@@ -1,6 +1,6 @@
 FROM node:26-alpine AS build-stage
 
-RUN corepack enable && corepack prepare pnpm@latest --activate
+RUN npm install -g pnpm@latest
 
 ENV PNPM_CONFIG_MINIMUM_RELEASE_AGE=0
 
