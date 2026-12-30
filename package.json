@@ -29,7 +29,7 @@
         "@biomejs/biome": "^2.6.12",
         "@stegripe/biomejs-config": "^1.1.0",
         "@types/node": "^26.6.12",
-        "rimraf": "^6.1.6",
+        "rimraf": "^6.1.7",
         "typescript": "^7.1.2"
     }
 }
